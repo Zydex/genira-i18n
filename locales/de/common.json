@@ -88,6 +88,10 @@
     "loading": "Wird geladen",
     "unavailable": "Nicht verfügbar"
   },
+  "maintenancePage": {
+    "message": "Genira wird derzeit planmäßig gewartet.\nBitte versuchen Sie es in Kürze erneut.",
+    "title": "Wir sind bald wieder da"
+  },
   "message": {
     "acceptAiUsagePolicy": "Ich akzeptiere die <a>Richtlinie zur KI-Datennutzung</a>",
     "acceptPrivacyPolicy": "Ich akzeptiere die <a>Datenschutzrichtlinie</a>",

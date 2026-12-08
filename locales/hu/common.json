@@ -88,6 +88,10 @@
     "loading": "Betöltés",
     "unavailable": "Nem elérhető"
   },
+  "maintenancePage": {
+    "message": "A Genira jelenleg ütemezett karbantartás alatt áll.\nKérjük, próbálja újra rövidesen.",
+    "title": "Hamarosan visszatérünk"
+  },
   "message": {
     "acceptAiUsagePolicy": "Elfogadom az <a>Adatok MI-felhasználására vonatkozó szabályzatot</a>",
     "acceptPrivacyPolicy": "Elfogadom az <a>Adatvédelmi szabályzatot</a>",

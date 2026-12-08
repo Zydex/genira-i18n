@@ -88,6 +88,10 @@
     "loading": "Se încarcă",
     "unavailable": "Indisponibil"
   },
+  "maintenancePage": {
+    "message": "Genira este în prezent în mentenanță programată.\nVă rugăm să reîncercați în scurt timp.",
+    "title": "Revenim în curând"
+  },
   "message": {
     "acceptAiUsagePolicy": "Accept <a>Politica de utilizare a datelor pentru AI</a>",
     "acceptPrivacyPolicy": "Accept <a>Politica de confidențialitate</a>",
