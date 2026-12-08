@@ -88,6 +88,10 @@
     "loading": "A carregar",
     "unavailable": "Indisponível"
   },
+  "maintenancePage": {
+    "message": "A Genira está atualmente em manutenção programada.\nTente novamente dentro de momentos.",
+    "title": "Voltaremos em breve"
+  },
   "message": {
     "acceptAiUsagePolicy": "Aceito a <a>Política de Utilização de Dados por IA</a>",
     "acceptPrivacyPolicy": "Aceito a <a>Política de Privacidade</a>",

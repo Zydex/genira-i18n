@@ -88,6 +88,10 @@
     "loading": "Loading",
     "unavailable": "Unavailable"
   },
+  "maintenancePage": {
+    "message": "Genira is currently undergoing scheduled maintenance.\nPlease check back shortly.",
+    "title": "We'll be back soon"
+  },
   "message": {
     "acceptAiUsagePolicy": "I accept the <a>Data AI Usage Policy</a>",
     "acceptPrivacyPolicy": "I accept the <a>Privacy Policy</a>",

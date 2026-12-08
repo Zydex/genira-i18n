@@ -88,6 +88,10 @@
     "loading": "Ładowanie",
     "unavailable": "Niedostępne"
   },
+  "maintenancePage": {
+    "message": "Genira przechodzi obecnie zaplanowaną konserwację.\nSpróbuj ponownie za chwilę.",
+    "title": "Wkrótce wracamy"
+  },
   "message": {
     "acceptAiUsagePolicy": "Akceptuję <a>Zasady wykorzystania danych przez AI</a>",
     "acceptPrivacyPolicy": "Akceptuję <a>Politykę prywatności</a>",

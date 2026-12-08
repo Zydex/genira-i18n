@@ -88,6 +88,10 @@
     "loading": "Läser in",
     "unavailable": "Inte tillgänglig"
   },
+  "maintenancePage": {
+    "message": "Genira genomgår just nu planerat underhåll.\nFörsök igen om en stund.",
+    "title": "Vi är snart tillbaka"
+  },
   "message": {
     "acceptAiUsagePolicy": "Jag godkänner <a>policyn för AI-användning av data</a>",
     "acceptPrivacyPolicy": "Jag godkänner <a>integritetspolicyn</a>",
