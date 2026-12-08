@@ -88,6 +88,10 @@
     "loading": "Laden",
     "unavailable": "Niet beschikbaar"
   },
+  "maintenancePage": {
+    "message": "Genira ondergaat momenteel gepland onderhoud.\nProbeer het straks opnieuw.",
+    "title": "We zijn zo terug"
+  },
   "message": {
     "acceptAiUsagePolicy": "Ik accepteer het <a>Beleid voor AI-gebruik van gegevens</a>",
     "acceptPrivacyPolicy": "Ik accepteer het <a>Privacybeleid</a>",

@@ -88,6 +88,10 @@
     "loading": "Načítání",
     "unavailable": "Nedostupné"
   },
+  "maintenancePage": {
+    "message": "V Genira právě probíhá plánovaná údržba.\nZkuste to prosím za chvíli znovu.",
+    "title": "Brzy jsme zpět"
+  },
   "message": {
     "acceptAiUsagePolicy": "Souhlasím se <a>Zásadami používání dat pro AI</a>",
     "acceptPrivacyPolicy": "Souhlasím se <a>Zásadami ochrany osobních údajů</a>",
