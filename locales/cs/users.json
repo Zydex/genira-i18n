@@ -9,6 +9,8 @@
     "changeRole": "Změnit roli",
     "deleteProfile": "Smazat profil",
     "remove": "Odebrat uživatele",
+    "requestBaa": "Vyžádat BAA",
+    "resendBaa": "Znovu odeslat BAA",
     "restoreAccess": "Obnovit přístup",
     "uploadPhoto": "Nahrát fotografii"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Zadejte níže e-maily a pozvěte uživatele do této organizace.",
+    "baaAlreadySigned": "Vaše organizace již smlouvu BAA podepsala.",
+    "baaAwaitingSignature": "Smlouva BAA byla odeslána na váš e-mail a čeká na podpis.",
+    "baaDeclined": "Smlouva BAA byla odmítnuta. Můžete požádat o novou.",
+    "baaDescription": "Smlouva HIPAA Business Associate Agreement (BAA) je volitelná. Pokud ji vaše organizace potřebuje, požádejte o ni zde a bude vám zaslána e-mailem k podpisu.",
+    "baaLoadError": "Stav smlouvy BAA nelze načíst. Zkuste to prosím později.",
+    "baaNotRequested": "O smlouvu BAA zatím nebylo požádáno.",
+    "baaRequestSuccess": "E-mail s BAA byl odeslán. Zkontrolujte prosím svou doručenou poštu.",
+    "baaSendFailed": "Požadovanou smlouvu Business Associate Agreement (BAA) se nepodařilo odeslat. Můžete o ni znovu požádat v Nastavení > Organizace.",
+    "baaSigned": "Vaše organizace podepsala smlouvu BAA.",
+    "baaSigned_date": "Vaše organizace podepsala smlouvu BAA dne {{date}}.",
+    "baaWithdrawn": "Smlouva BAA byla odvolána. Můžete požádat o novou.",
     "changePassword": "Bude odeslán e-mail s odkazem pro změnu hesla.",
     "changePassword_email": "Na adresu {{email}} bude odeslán e-mail s odkazem pro změnu hesla.",
     "changeRole": "Aktualizovat roli:",
@@ -40,6 +53,7 @@
     "user": "Uživatel"
   },
   "title": {
+    "baa": "Smlouva Business Associate Agreement (BAA)",
     "changePassword": "Změnit heslo",
     "changeRole": "Změnit roli",
     "changeRole_user": "Aktualizovat roli uživatele {{user}}:",

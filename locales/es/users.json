@@ -9,6 +9,8 @@
     "changeRole": "Cambiar rol",
     "deleteProfile": "Eliminar perfil",
     "remove": "Quitar usuario",
+    "requestBaa": "Solicitar BAA",
+    "resendBaa": "Reenviar BAA",
     "restoreAccess": "Restaurar acceso",
     "uploadPhoto": "Subir foto"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Introduzca los correos electrónicos a continuación para invitar a usuarios a esta organización.",
+    "baaAlreadySigned": "Su organización ya ha firmado el BAA.",
+    "baaAwaitingSignature": "Se ha enviado un BAA a su correo electrónico y está pendiente de firma.",
+    "baaDeclined": "El BAA fue rechazado. Puede solicitar uno nuevo.",
+    "baaDescription": "El Acuerdo de Socio Comercial (BAA) de HIPAA es opcional. Si su organización lo necesita, solicítelo aquí y se le enviará por correo electrónico para que lo firme.",
+    "baaLoadError": "No se pudo cargar el estado del BAA. Inténtelo de nuevo más tarde.",
+    "baaNotRequested": "No se ha solicitado ningún BAA.",
+    "baaRequestSuccess": "Correo electrónico del BAA enviado. Revise su bandeja de entrada.",
+    "baaSendFailed": "No se pudo enviar el Acuerdo de Socio Comercial (BAA) que solicitó. Puede volver a solicitarlo en Configuración > Organización.",
+    "baaSigned": "Su organización ha firmado el BAA.",
+    "baaSigned_date": "Su organización firmó el BAA el {{date}}.",
+    "baaWithdrawn": "El BAA fue retirado. Puede solicitar uno nuevo.",
     "changePassword": "Se enviará un correo electrónico con un enlace para cambiar la contraseña.",
     "changePassword_email": "Se enviará un correo electrónico a {{email}} con un enlace para cambiar la contraseña.",
     "changeRole": "Actualizar rol:",
@@ -40,6 +53,7 @@
     "user": "Usuario"
   },
   "title": {
+    "baa": "Acuerdo de Socio Comercial (BAA)",
     "changePassword": "Cambiar contraseña",
     "changeRole": "Cambiar rol",
     "changeRole_user": "Actualice el rol de {{user}}:",

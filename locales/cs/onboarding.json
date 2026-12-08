@@ -6,6 +6,7 @@
     "region": "Datový region",
     "regionDescription_long": "Vyberte region, ve kterém budou data vaší organizace ukládána, zpracovávána a zálohována. \n<bold>Tato volba je trvalá a po nastavení ji nelze změnit.</bold> Pro nejlepší výkon zvolte region nejblíže vašim uživatelům, nebo region, který odpovídá vašim regulatorním požadavkům (např. GDPR, HIPAA, zákony o lokalizaci dat).\n\nZměna regionu vyžaduje vytvoření nové organizace a ruční migraci.",
     "regionDescription_short": "Vyberte region, ve kterém budou data vaší organizace ukládána, zpracovávána a zálohována.\n<bold>Tato volba je trvalá a po nastavení ji nelze změnit.</bold>",
+    "requestBaa": "Pro dodržení předpisů HIPAA potřebuji smlouvu Business Associate Agreement",
     "subtitle": "Automatické generování 3D tisknutelných modelů z intraorálních skenů",
     "title": "Vytvořte si účet Genira",
     "website": "Webové stránky"

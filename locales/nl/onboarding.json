@@ -6,6 +6,7 @@
     "region": "Dataregio",
     "regionDescription_long": "Selecteer de regio waar de gegevens van uw organisatie worden opgeslagen, verwerkt en geback-upt. \n<bold>Deze keuze is definitief en kan na de installatie niet meer worden gewijzigd.</bold> Kies de regio die het dichtst bij uw gebruikers ligt voor de beste prestaties, of de regio die aansluit bij uw wettelijke vereisten (bijv. AVG, HIPAA, wetgeving inzake gegevenslocatie).\n\nAls u van regio wilt wisselen, moet u een nieuwe organisatie aanmaken en handmatig migreren.",
     "regionDescription_short": "Selecteer de regio waar de gegevens van uw organisatie worden opgeslagen, verwerkt en geback-upt.\n<bold>Deze keuze is definitief en kan na de installatie niet meer worden gewijzigd.</bold>",
+    "requestBaa": "Ik heb een Business Associate Agreement nodig voor HIPAA-naleving",
     "subtitle": "Genereer automatisch 3D-printbare modellen uit intraorale scans",
     "title": "Maak uw Genira-account aan",
     "website": "Website"

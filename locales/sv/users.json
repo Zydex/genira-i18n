@@ -9,6 +9,8 @@
     "changeRole": "Ändra roll",
     "deleteProfile": "Radera profil",
     "remove": "Ta bort användare",
+    "requestBaa": "Begär BAA",
+    "resendBaa": "Skicka BAA igen",
     "restoreAccess": "Återställ åtkomst",
     "uploadPhoto": "Ladda upp foto"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Ange e-postadresser nedan för att bjuda in användare till den här organisationen.",
+    "baaAlreadySigned": "Din organisation har redan undertecknat BAA:t.",
+    "baaAwaitingSignature": "Ett BAA har skickats till din e-postadress och väntar på underskrift.",
+    "baaDeclined": "BAA:t avböjdes. Du kan begära ett nytt.",
+    "baaDescription": "Ett HIPAA Business Associate Agreement (BAA) är valfritt. Om din organisation behöver ett kan du begära det här, så skickas det till dig via e-post för underskrift.",
+    "baaLoadError": "Det gick inte att läsa in BAA-status. Försök igen senare.",
+    "baaNotRequested": "Inget BAA har begärts.",
+    "baaRequestSuccess": "BAA-e-postmeddelandet har skickats. Kontrollera din inkorg.",
+    "baaSendFailed": "Det begärda Business Associate Agreement (BAA) kunde inte skickas. Du kan begära det igen under Inställningar > Organisation.",
+    "baaSigned": "Din organisation har undertecknat BAA:t.",
+    "baaSigned_date": "Din organisation undertecknade BAA:t den {{date}}.",
+    "baaWithdrawn": "BAA:t återkallades. Du kan begära ett nytt.",
     "changePassword": "Ett e-postmeddelande med en länk för att byta lösenord kommer att skickas.",
     "changePassword_email": "Ett e-postmeddelande med en länk för att byta lösenord kommer att skickas till {{email}}.",
     "changeRole": "Uppdatera roll:",
@@ -40,6 +53,7 @@
     "user": "Användare"
   },
   "title": {
+    "baa": "Business Associate Agreement (BAA)",
     "changePassword": "Byt lösenord",
     "changeRole": "Ändra roll",
     "changeRole_user": "Uppdatera rollen för {{user}}:",

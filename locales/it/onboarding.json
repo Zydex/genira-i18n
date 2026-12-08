@@ -6,6 +6,7 @@
     "region": "Regione dei dati",
     "regionDescription_long": "Selezioni la regione in cui i dati della Sua organizzazione verranno archiviati, elaborati e sottoposti a backup. \n<bold>Questa scelta è definitiva e non potrà essere modificata dopo la configurazione.</bold> Scelga la regione più vicina ai Suoi utenti per ottenere le migliori prestazioni, oppure quella conforme ai Suoi requisiti normativi (ad es. GDPR, HIPAA, leggi sulla residenza dei dati).\n\nPer cambiare regione è necessario creare una nuova organizzazione ed eseguire la migrazione manualmente.",
     "regionDescription_short": "Selezioni la regione in cui i dati della Sua organizzazione verranno archiviati, elaborati e sottoposti a backup.\n<bold>Questa scelta è definitiva e non potrà essere modificata dopo la configurazione.</bold>",
+    "requestBaa": "Ho bisogno di un Business Associate Agreement per la conformità HIPAA",
     "subtitle": "Genera automaticamente modelli stampabili in 3D da scansioni intraorali",
     "title": "Crei il Suo account Genira",
     "website": "Sito web"

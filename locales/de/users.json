@@ -9,6 +9,8 @@
     "changeRole": "Rolle ändern",
     "deleteProfile": "Profil löschen",
     "remove": "Benutzer entfernen",
+    "requestBaa": "BAA anfordern",
+    "resendBaa": "BAA erneut senden",
     "restoreAccess": "Zugriff wiederherstellen",
     "uploadPhoto": "Foto hochladen"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Geben Sie unten E-Mail-Adressen ein, um Benutzer zu dieser Organisation einzuladen.",
+    "baaAlreadySigned": "Ihre Organisation hat das BAA bereits unterzeichnet.",
+    "baaAwaitingSignature": "Ein BAA wurde an Ihre E-Mail-Adresse gesendet und muss noch unterzeichnet werden.",
+    "baaDeclined": "Das BAA wurde abgelehnt. Sie können ein neues anfordern.",
+    "baaDescription": "Ein HIPAA Business Associate Agreement (BAA) ist optional. Wenn Ihre Organisation eines benötigt, fordern Sie es hier an. Es wird Ihnen dann zur Unterzeichnung per E-Mail zugesandt.",
+    "baaLoadError": "Der BAA-Status konnte nicht geladen werden. Bitte versuchen Sie es später erneut.",
+    "baaNotRequested": "Es wurde noch kein BAA angefordert.",
+    "baaRequestSuccess": "BAA-E-Mail gesendet. Bitte überprüfen Sie Ihren Posteingang.",
+    "baaSendFailed": "Das angeforderte Business Associate Agreement (BAA) konnte nicht gesendet werden. Sie können es unter Einstellungen > Organisation erneut anfordern.",
+    "baaSigned": "Ihre Organisation hat das BAA unterzeichnet.",
+    "baaSigned_date": "Ihre Organisation hat das BAA am {{date}} unterzeichnet.",
+    "baaWithdrawn": "Das BAA wurde widerrufen. Sie können ein neues anfordern.",
     "changePassword": "Es wird eine E-Mail mit einem Link zum Ändern des Passworts gesendet.",
     "changePassword_email": "Es wird eine E-Mail mit einem Link zum Ändern des Passworts an {{email}} gesendet.",
     "changeRole": "Rolle aktualisieren:",
@@ -40,6 +53,7 @@
     "user": "Benutzer"
   },
   "title": {
+    "baa": "Business Associate Agreement (BAA)",
     "changePassword": "Passwort ändern",
     "changeRole": "Rolle ändern",
     "changeRole_user": "Rolle von {{user}} aktualisieren:",
