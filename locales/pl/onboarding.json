@@ -6,6 +6,7 @@
     "region": "Region danych",
     "regionDescription_long": "Wybierz region, w którym dane Twojej organizacji będą przechowywane, przetwarzane i kopiowane zapasowo. \n<bold>Ten wybór jest ostateczny i nie można go zmienić po zakończeniu konfiguracji.</bold> Wybierz region najbliższy Twoim użytkownikom, aby uzyskać najlepszą wydajność, lub region zgodny z wymogami prawnymi (np. RODO, HIPAA, przepisy dotyczące lokalizacji danych).\n\nZmiana regionu wymaga utworzenia nowej organizacji i ręcznej migracji.",
     "regionDescription_short": "Wybierz region, w którym dane Twojej organizacji będą przechowywane, przetwarzane i kopiowane zapasowo.\n<bold>Ten wybór jest ostateczny i nie można go zmienić po zakończeniu konfiguracji.</bold>",
+    "requestBaa": "Potrzebuję umowy Business Associate Agreement w celu zachowania zgodności z HIPAA",
     "subtitle": "Automatycznie generuj modele do druku 3D ze skanów wewnątrzustnych",
     "title": "Utwórz konto Genira",
     "website": "Strona internetowa"

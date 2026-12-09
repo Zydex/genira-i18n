@@ -6,6 +6,7 @@
     "region": "Dataregion",
     "regionDescription_long": "Välj den region där din organisations data ska lagras, bearbetas och säkerhetskopieras. \n<bold>Det här valet är permanent och kan inte ändras efter konfigurationen.</bold> Välj den region som ligger närmast dina användare för bästa prestanda, eller den som uppfyller dina regulatoriska krav (t.ex. GDPR, HIPAA, lagar om datalokalisering).\n\nFör att byta region måste du skapa en ny organisation och migrera data manuellt.",
     "regionDescription_short": "Välj den region där din organisations data ska lagras, bearbetas och säkerhetskopieras.\n<bold>Det här valet är permanent och kan inte ändras efter konfigurationen.</bold>",
+    "requestBaa": "Jag behöver ett Business Associate Agreement för HIPAA-efterlevnad",
     "subtitle": "Skapa 3D-utskrivbara modeller automatiskt från intraorala skanningar",
     "title": "Skapa ditt Genira-konto",
     "website": "Webbplats"

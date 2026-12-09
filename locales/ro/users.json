@@ -9,6 +9,8 @@
     "changeRole": "Schimbați rolul",
     "deleteProfile": "Ștergeți profilul",
     "remove": "Eliminați utilizatorul",
+    "requestBaa": "Solicitați BAA",
+    "resendBaa": "Retrimiteți BAA",
     "restoreAccess": "Restabiliți accesul",
     "uploadPhoto": "Încărcați fotografia"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Introduceți mai jos adresele de e-mail pentru a invita utilizatori în această organizație.",
+    "baaAlreadySigned": "Organizația dvs. a semnat deja BAA-ul.",
+    "baaAwaitingSignature": "Un BAA a fost trimis la adresa dvs. de e-mail și așteaptă semnarea.",
+    "baaDeclined": "BAA-ul a fost refuzat. Puteți solicita unul nou.",
+    "baaDescription": "Acordul de asociat de afaceri (BAA) HIPAA este opțional. Dacă organizația dvs. are nevoie de unul, solicitați-l aici și vă va fi trimis prin e-mail pentru semnare.",
+    "baaLoadError": "Nu s-a putut încărca starea BAA-ului. Vă rugăm să încercați din nou mai târziu.",
+    "baaNotRequested": "Nu a fost solicitat niciun BAA.",
+    "baaRequestSuccess": "E-mailul BAA a fost trimis. Vă rugăm să vă verificați căsuța de e-mail.",
+    "baaSendFailed": "Acordul de asociat de afaceri (BAA) solicitat nu a putut fi trimis. Îl puteți solicita din nou din Setări > Organizație.",
+    "baaSigned": "Organizația dvs. a semnat BAA-ul.",
+    "baaSigned_date": "Organizația dvs. a semnat BAA-ul pe {{date}}.",
+    "baaWithdrawn": "BAA-ul a fost retras. Puteți solicita unul nou.",
     "changePassword": "Va fi trimis un e-mail cu un link pentru schimbarea parolei.",
     "changePassword_email": "Va fi trimis un e-mail la {{email}} cu un link pentru schimbarea parolei.",
     "changeRole": "Actualizați rolul:",
@@ -40,6 +53,7 @@
     "user": "Utilizator"
   },
   "title": {
+    "baa": "Acord de asociat de afaceri (BAA)",
     "changePassword": "Schimbați parola",
     "changeRole": "Schimbați rolul",
     "changeRole_user": "Actualizați rolul pentru {{user}}:",

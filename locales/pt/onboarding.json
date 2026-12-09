@@ -6,6 +6,7 @@
     "region": "Região de dados",
     "regionDescription_long": "Selecione a região onde os dados da sua organização serão armazenados, processados e objeto de cópia de segurança. \n<bold>Esta escolha é permanente e não pode ser alterada após a configuração.</bold> Escolha a região mais próxima dos seus utilizadores para obter o melhor desempenho, ou aquela que corresponde aos seus requisitos regulamentares (p. ex., RGPD, HIPAA, leis de residência de dados).\n\nMudar de região requer a criação de uma nova organização e a migração manual.",
     "regionDescription_short": "Selecione a região onde os dados da sua organização serão armazenados, processados e objeto de cópia de segurança.\n<bold>Esta escolha é permanente e não pode ser alterada após a configuração.</bold>",
+    "requestBaa": "Preciso de um Acordo de Associado Comercial para cumprimento da HIPAA",
     "subtitle": "Gere automaticamente modelos 3D imprimíveis a partir de digitalizações intraorais",
     "title": "Crie a sua conta Genira",
     "website": "Website"

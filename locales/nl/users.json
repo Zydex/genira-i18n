@@ -9,6 +9,8 @@
     "changeRole": "Rol wijzigen",
     "deleteProfile": "Profiel verwijderen",
     "remove": "Gebruiker verwijderen",
+    "requestBaa": "BAA aanvragen",
+    "resendBaa": "BAA opnieuw verzenden",
     "restoreAccess": "Toegang herstellen",
     "uploadPhoto": "Foto uploaden"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Voer hieronder e-mailadressen in om gebruikers uit te nodigen voor deze organisatie.",
+    "baaAlreadySigned": "Uw organisatie heeft de BAA al ondertekend.",
+    "baaAwaitingSignature": "Er is een BAA naar uw e-mailadres verzonden. Deze moet nog worden ondertekend.",
+    "baaDeclined": "De BAA is geweigerd. U kunt een nieuwe aanvragen.",
+    "baaDescription": "Een HIPAA Business Associate Agreement (BAA) is optioneel. Als uw organisatie er een nodig heeft, vraag deze dan hier aan. U ontvangt de BAA per e-mail om te ondertekenen.",
+    "baaLoadError": "Kan de status van de BAA niet laden. Probeer het later opnieuw.",
+    "baaNotRequested": "Er is nog geen BAA aangevraagd.",
+    "baaRequestSuccess": "BAA-e-mail verzonden. Controleer uw inbox.",
+    "baaSendFailed": "De aangevraagde Business Associate Agreement (BAA) kon niet worden verzonden. U kunt deze opnieuw aanvragen via Instellingen > Organisatie.",
+    "baaSigned": "Uw organisatie heeft de BAA ondertekend.",
+    "baaSigned_date": "Uw organisatie heeft de BAA op {{date}} ondertekend.",
+    "baaWithdrawn": "De BAA is ingetrokken. U kunt een nieuwe aanvragen.",
     "changePassword": "Er wordt een e-mail verzonden met een link om het wachtwoord te wijzigen.",
     "changePassword_email": "Er wordt een e-mail naar {{email}} verzonden met een link om het wachtwoord te wijzigen.",
     "changeRole": "Rol bijwerken:",
@@ -40,6 +53,7 @@
     "user": "Gebruiker"
   },
   "title": {
+    "baa": "Business Associate Agreement (BAA)",
     "changePassword": "Wachtwoord wijzigen",
     "changeRole": "Rol wijzigen",
     "changeRole_user": "Werk de rol van {{user}} bij:",

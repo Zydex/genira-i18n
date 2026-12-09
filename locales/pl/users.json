@@ -9,6 +9,8 @@
     "changeRole": "Zmień rolę",
     "deleteProfile": "Usuń profil",
     "remove": "Usuń użytkownika",
+    "requestBaa": "Poproś o BAA",
+    "resendBaa": "Wyślij BAA ponownie",
     "restoreAccess": "Przywróć dostęp",
     "uploadPhoto": "Prześlij zdjęcie"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Wprowadź poniżej adresy e-mail, aby zaprosić użytkowników do tej organizacji.",
+    "baaAlreadySigned": "Twoja organizacja już podpisała umowę BAA.",
+    "baaAwaitingSignature": "Umowa BAA została wysłana na Twój adres e-mail i oczekuje na podpis.",
+    "baaDeclined": "Umowa BAA została odrzucona. Możesz poprosić o nową.",
+    "baaDescription": "Umowa HIPAA Business Associate Agreement (BAA) jest opcjonalna. Jeśli Twoja organizacja jej potrzebuje, poproś o nią tutaj, a zostanie wysłana do Ciebie e-mailem do podpisania.",
+    "baaLoadError": "Nie można wczytać statusu umowy BAA. Spróbuj ponownie później.",
+    "baaNotRequested": "Nie poproszono jeszcze o umowę BAA.",
+    "baaRequestSuccess": "Wysłano wiadomość e-mail z umową BAA. Sprawdź swoją skrzynkę odbiorczą.",
+    "baaSendFailed": "Nie udało się wysłać umowy Business Associate Agreement (BAA), o którą poproszono. Możesz poprosić o nią ponownie w sekcji Ustawienia > Organizacja.",
+    "baaSigned": "Twoja organizacja podpisała umowę BAA.",
+    "baaSigned_date": "Twoja organizacja podpisała umowę BAA dnia {{date}}.",
+    "baaWithdrawn": "Umowa BAA została wycofana. Możesz poprosić o nową.",
     "changePassword": "Zostanie wysłana wiadomość e-mail z linkiem do zmiany hasła.",
     "changePassword_email": "Na adres {{email}} zostanie wysłana wiadomość e-mail z linkiem do zmiany hasła.",
     "changeRole": "Zaktualizuj rolę:",
@@ -40,6 +53,7 @@
     "user": "Użytkownik"
   },
   "title": {
+    "baa": "Umowa Business Associate Agreement (BAA)",
     "changePassword": "Zmień hasło",
     "changeRole": "Zmień rolę",
     "changeRole_user": "Zaktualizuj rolę użytkownika {{user}}:",

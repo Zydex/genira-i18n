@@ -9,6 +9,8 @@
     "changeRole": "Cambia ruolo",
     "deleteProfile": "Elimina profilo",
     "remove": "Rimuovi utente",
+    "requestBaa": "Richiedi BAA",
+    "resendBaa": "Reinvia BAA",
     "restoreAccess": "Ripristina accesso",
     "uploadPhoto": "Carica foto"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Inserisci gli indirizzi email qui sotto per invitare utenti in questa organizzazione.",
+    "baaAlreadySigned": "La tua organizzazione ha già firmato il BAA.",
+    "baaAwaitingSignature": "Un BAA è stato inviato al tuo indirizzo email ed è in attesa di firma.",
+    "baaDeclined": "Il BAA è stato rifiutato. Puoi richiederne uno nuovo.",
+    "baaDescription": "Un Business Associate Agreement (BAA) HIPAA è facoltativo. Se la tua organizzazione ne ha bisogno, richiedilo qui e ti verrà inviato via email per la firma.",
+    "baaLoadError": "Impossibile caricare lo stato del BAA. Riprova più tardi.",
+    "baaNotRequested": "Non è stato richiesto alcun BAA.",
+    "baaRequestSuccess": "Email BAA inviata. Controlla la tua casella di posta.",
+    "baaSendFailed": "Non è stato possibile inviare il Business Associate Agreement (BAA) richiesto. Puoi richiederlo di nuovo in Impostazioni > Organizzazione.",
+    "baaSigned": "La tua organizzazione ha firmato il BAA.",
+    "baaSigned_date": "La tua organizzazione ha firmato il BAA il {{date}}.",
+    "baaWithdrawn": "Il BAA è stato revocato. Puoi richiederne uno nuovo.",
     "changePassword": "Verrà inviata un'email con un link per cambiare la password.",
     "changePassword_email": "Verrà inviata un'email a {{email}} con un link per cambiare la password.",
     "changeRole": "Aggiorna ruolo:",
@@ -40,6 +53,7 @@
     "user": "Utente"
   },
   "title": {
+    "baa": "Business Associate Agreement (BAA)",
     "changePassword": "Cambia password",
     "changeRole": "Cambia ruolo",
     "changeRole_user": "Aggiorna il ruolo di {{user}}:",

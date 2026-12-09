@@ -9,6 +9,8 @@
     "changeRole": "Change Role",
     "deleteProfile": "Delete Profile",
     "remove": "Remove User",
+    "requestBaa": "Request BAA",
+    "resendBaa": "Resend BAA",
     "restoreAccess": "Restore Access",
     "uploadPhoto": "Upload Photo"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Enter emails below to invite users to this organisation.",
+    "baaAlreadySigned": "Your organisation has already signed the BAA.",
+    "baaAwaitingSignature": "A BAA has been sent to your email and is awaiting signature.",
+    "baaDeclined": "The BAA was declined. You can request a new one.",
+    "baaDescription": "A HIPAA Business Associate Agreement (BAA) is optional. If your organisation needs one, request it here and it will be emailed to you to sign.",
+    "baaLoadError": "Unable to load the BAA status. Please try again later.",
+    "baaNotRequested": "No BAA has been requested.",
+    "baaRequestSuccess": "BAA email sent. Please check your inbox.",
+    "baaSendFailed": "The Business Associate Agreement (BAA) you requested could not be sent. You can request it again in Settings > Organisation.",
+    "baaSigned": "Your organisation has signed the BAA.",
+    "baaSigned_date": "Your organisation signed the BAA on {{date}}.",
+    "baaWithdrawn": "The BAA was withdrawn. You can request a new one.",
     "changePassword": "An email will be sent with a password change link.",
     "changePassword_email": "An email will be sent to {{email}} with a password change link.",
     "changeRole": "Update role:",
@@ -40,6 +53,7 @@
     "user": "User"
   },
   "title": {
+    "baa": "Business Associate Agreement (BAA)",
     "changePassword": "Change Password",
     "changeRole": "Change Role",
     "changeRole_user": "Update the role of {{user}}:",

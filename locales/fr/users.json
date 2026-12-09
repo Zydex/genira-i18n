@@ -9,6 +9,8 @@
     "changeRole": "Modifier le rôle",
     "deleteProfile": "Supprimer le profil",
     "remove": "Retirer l'utilisateur",
+    "requestBaa": "Demander le BAA",
+    "resendBaa": "Renvoyer le BAA",
     "restoreAccess": "Rétablir l'accès",
     "uploadPhoto": "Téléverser une photo"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Saisissez les adresses e-mail ci-dessous pour inviter des utilisateurs dans cette organisation.",
+    "baaAlreadySigned": "Votre organisation a déjà signé le BAA.",
+    "baaAwaitingSignature": "Un BAA a été envoyé à votre adresse e-mail et est en attente de signature.",
+    "baaDeclined": "Le BAA a été refusé. Vous pouvez en demander un nouveau.",
+    "baaDescription": "Un accord d'associé commercial (BAA) HIPAA est facultatif. Si votre organisation en a besoin, demandez-le ici et il vous sera envoyé par e-mail pour signature.",
+    "baaLoadError": "Impossible de charger le statut du BAA. Veuillez réessayer plus tard.",
+    "baaNotRequested": "Aucun BAA n'a été demandé.",
+    "baaRequestSuccess": "E-mail du BAA envoyé. Veuillez consulter votre boîte de réception.",
+    "baaSendFailed": "L'accord d'associé commercial (BAA) que vous avez demandé n'a pas pu être envoyé. Vous pouvez le demander à nouveau dans Paramètres > Organisation.",
+    "baaSigned": "Votre organisation a signé le BAA.",
+    "baaSigned_date": "Votre organisation a signé le BAA le {{date}}.",
+    "baaWithdrawn": "Le BAA a été retiré. Vous pouvez en demander un nouveau.",
     "changePassword": "Un e-mail contenant un lien de modification du mot de passe sera envoyé.",
     "changePassword_email": "Un e-mail contenant un lien de modification du mot de passe sera envoyé à {{email}}.",
     "changeRole": "Modifier le rôle :",
@@ -40,6 +53,7 @@
     "user": "Utilisateur"
   },
   "title": {
+    "baa": "Accord d'associé commercial (BAA)",
     "changePassword": "Modifier le mot de passe",
     "changeRole": "Modifier le rôle",
     "changeRole_user": "Modifier le rôle de {{user}} :",

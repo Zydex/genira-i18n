@@ -6,6 +6,7 @@
     "region": "Regiunea datelor",
     "regionDescription_long": "Selectați regiunea în care datele organizației dumneavoastră vor fi stocate, procesate și copiate de rezervă. \n<bold>Această alegere este permanentă și nu poate fi modificată după configurare.</bold> Alegeți regiunea cea mai apropiată de utilizatorii dumneavoastră pentru performanțe optime sau pe cea care corespunde cerințelor dumneavoastră de reglementare (de ex., GDPR, HIPAA, legi privind rezidența datelor).\n\nSchimbarea regiunii necesită crearea unei organizații noi și migrarea manuală.",
     "regionDescription_short": "Selectați regiunea în care datele organizației dumneavoastră vor fi stocate, procesate și copiate de rezervă.\n<bold>Această alegere este permanentă și nu poate fi modificată după configurare.</bold>",
+    "requestBaa": "Am nevoie de un Acord de asociat de afaceri pentru conformitatea cu HIPAA",
     "subtitle": "Generați automat modele imprimabile 3D din scanări intraorale",
     "title": "Creați-vă contul Genira",
     "website": "Site web"

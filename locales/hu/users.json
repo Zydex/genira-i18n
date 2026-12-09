@@ -9,6 +9,8 @@
     "changeRole": "Szerepkör módosítása",
     "deleteProfile": "Profil törlése",
     "remove": "Felhasználó eltávolítása",
+    "requestBaa": "BAA igénylése",
+    "resendBaa": "BAA újraküldése",
     "restoreAccess": "Hozzáférés visszaállítása",
     "uploadPhoto": "Fénykép feltöltése"
   },
@@ -19,6 +21,17 @@
   },
   "message": {
     "addUsers": "Adja meg alább az e-mail-címeket, hogy felhasználókat hívjon meg ebbe a szervezetbe.",
+    "baaAlreadySigned": "Szervezete már aláírta a BAA-t.",
+    "baaAwaitingSignature": "A BAA-t elküldtük az e-mail-címére, és aláírásra vár.",
+    "baaDeclined": "A BAA-t elutasították. Igényelhet újat.",
+    "baaDescription": "A HIPAA üzleti társulási megállapodás (BAA) nem kötelező. Ha szervezetének szüksége van rá, itt igényelheti, és e-mailben elküldjük Önnek aláírásra.",
+    "baaLoadError": "Nem sikerült betölteni a BAA állapotát. Kérjük, próbálja újra később.",
+    "baaNotRequested": "Még nem igényeltek BAA-t.",
+    "baaRequestSuccess": "A BAA e-mail elküldve. Kérjük, ellenőrizze a beérkező leveleit.",
+    "baaSendFailed": "Az igényelt üzleti társulási megállapodást (BAA) nem sikerült elküldeni. A Beállítások > Szervezet menüpontban újra igényelheti.",
+    "baaSigned": "Szervezete aláírta a BAA-t.",
+    "baaSigned_date": "Szervezete {{date}} napján aláírta a BAA-t.",
+    "baaWithdrawn": "A BAA-t visszavonták. Igényelhet újat.",
     "changePassword": "E-mailt küldünk a jelszó módosítására szolgáló hivatkozással.",
     "changePassword_email": "E-mailt küldünk a(z) {{email}} címre a jelszó módosítására szolgáló hivatkozással.",
     "changeRole": "Szerepkör frissítése:",
@@ -40,6 +53,7 @@
     "user": "Felhasználó"
   },
   "title": {
+    "baa": "Üzleti társulási megállapodás (BAA)",
     "changePassword": "Jelszó módosítása",
     "changeRole": "Szerepkör módosítása",
     "changeRole_user": "{{user}} szerepkörének frissítése:",

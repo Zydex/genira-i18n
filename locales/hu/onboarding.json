@@ -6,6 +6,7 @@
     "region": "Adatrégió",
     "regionDescription_long": "Válassza ki azt a régiót, ahol szervezete adatait tárolják, feldolgozzák és biztonsági mentéssel látják el. \n<bold>Ez a választás végleges, a beállítás után nem módosítható.</bold> A legjobb teljesítmény érdekében válassza a felhasználóihoz legközelebbi régiót, vagy azt, amely megfelel a szabályozási követelményeknek (pl. GDPR, HIPAA, adattárolási helyre vonatkozó jogszabályok).\n\nA régió módosításához új szervezetet kell létrehozni, és az adatokat manuálisan kell átköltöztetni.",
     "regionDescription_short": "Válassza ki azt a régiót, ahol szervezete adatait tárolják, feldolgozzák és biztonsági mentéssel látják el.\n<bold>Ez a választás végleges, a beállítás után nem módosítható.</bold>",
+    "requestBaa": "Üzleti társulási megállapodásra van szükségem a HIPAA-megfelelőséghez",
     "subtitle": "3D nyomtatható modellek automatikus generálása intraorális szkennelésekből",
     "title": "Hozza létre Genira-fiókját",
     "website": "Weboldal"

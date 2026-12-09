@@ -6,6 +6,7 @@
     "region": "Región de datos",
     "regionDescription_long": "Seleccione la región donde se almacenarán, procesarán y respaldarán los datos de su organización. \n<bold>Esta elección es permanente y no se puede cambiar después de la configuración.</bold> Elija la región más cercana a sus usuarios para obtener el mejor rendimiento, o la que se ajuste a sus requisitos normativos (p. ej., RGPD, HIPAA, leyes de residencia de datos).\n\nCambiar de región requiere crear una nueva organización y migrar manualmente.",
     "regionDescription_short": "Seleccione la región donde se almacenarán, procesarán y respaldarán los datos de su organización.\n<bold>Esta elección es permanente y no se puede cambiar después de la configuración.</bold>",
+    "requestBaa": "Necesito un Acuerdo de Socio Comercial para el cumplimiento de HIPAA",
     "subtitle": "Genere automáticamente modelos imprimibles en 3D a partir de escaneos intraorales",
     "title": "Cree su cuenta de Genira",
     "website": "Sitio web"
