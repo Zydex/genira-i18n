@@ -5,9 +5,11 @@
     "browse": "Przeglądaj",
     "browseDirectories": "Przeglądaj foldery",
     "browseFiles": "Przeglądaj pliki",
+    "connectFunnel": "Połącz z Funnel",
     "downloadDesigns": "Pobierz projekty",
     "moveToNewCase": "Przenieś do nowego przypadku",
     "newCase": "Nowy przypadek",
+    "sendAgain": "Wyślij ponownie",
     "sendToFunnel": "Wyślij do Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Nie udało się przetworzyć {{count}} przypadku",
     "failedToProcessCases_other": "Nie udało się przetworzyć przypadków: {{count}}",
+    "funnelNotConnected": "Genira nie jest już połączona z Funnel. Połącz ponownie Funnel w Zarządzaj > Aplikacje, aby wysyłać przypadki.",
     "missingUpperAndLower": {
       "message": "Nazwy skanów nie są zgodne z rozpoznawaną konwencją. Zmień nazwy plików lub utwórz nową konwencję nazewnictwa. <a>Dowiedz się więcej</a>",
       "title": "Nie można rozpoznać skanów"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Wygląda na to, że co najmniej jeden z Twoich plików jest już modelem z cokołem. Prześlij surowe skany, aby wygenerować modele z cokołem.\n\n<a>Daj nam znać</a>, jeśli oczekiwałeś możliwości używania modeli z cokołem lub chcesz przekazać inną opinię.",
+    "casesAlreadyInFunnel_one": "Ten przypadek został już wysłany do Funnel. Wysłać go ponownie jako nową część?",
+    "casesAlreadyInFunnel_other": "Przypadki już wysłane do Funnel: {{count}}. Wysłać je ponownie jako nowe części?",
     "downloadRejectedDesigns_one": "Z Twojego konta zostanie pobranych {{cost}} kredytów.",
     "downloadRejectedDesigns_other": "Twój wybór zawiera przypadki, które zostały wcześniej odrzucone: {{count}}.\n\nZ Twojego konta zostanie pobranych {{cost}} kredytów.",
     "downloadRejectedInsufficientCredits_one": "Nie można pobrać odrzuconych projektów z powodu niewystarczającej liczby kredytów.\n\nSkontaktuj się z administratorem lub właścicielem organizacji, aby doładować kredyty.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>i {{count}} inny</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>i inne ({{count}})</span>",
     "emptyFolderHelp": "W wybranym folderze nie wykryto żadnych plików. Sprawdź jego zawartość i spróbuj ponownie.",
+    "funnelAccessDenied": "Nie przyznano dostępu do Twojego konta Funnel. Aby wysyłać przypadki do Funnel, połącz go w Zarządzaj > Aplikacje i zatwierdź dostęp.",
+    "funnelConnectionFailed": "Genira nie mogła połączyć się z Twoim kontem Funnel. Zaloguj się do Funnel, aby połączyć je ponownie.",
+    "funnelDisconnected": "Genira została odłączona w Funnel. Aby ponownie wysyłać przypadki do Funnel, połącz go w Zarządzaj > Aplikacje.",
+    "funnelSessionExpired": "Twoja sesja Funnel wygasła. Zaloguj się do Funnel, aby nadal wysyłać przypadki.",
     "markCasesAsRejected": "Odrzuconych projektów nie można pobrać. Wszelkie kredyty zablokowane na ten projekt zostaną zwrócone.",
     "noCases": "Nie znaleziono przypadków",
     "noScans": "Ten przypadek nie zawiera skanów.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "Liczba przypadków, które zostaną trwale usunięte z systemu: {{count}}."
   },
   "title": {
+    "alreadySentToFunnel": "Już wysłano do Funnel",
     "caseID": "ID przypadku",
     "caseName": "Nazwa przypadku",
     "caseNumber": "Numer przypadku",
@@ -222,6 +232,10 @@
     "designs": "Projekty",
     "downloadRejectedDesigns": "Pobrać odrzucone projekty?",
     "failed": "Niepowodzenie",
+    "funnelAccessDenied": "Nie przyznano dostępu do Funnel",
+    "funnelConnectionFailed": "Nie udało się połączyć z Funnel",
+    "funnelDisconnected": "Funnel odłączony",
+    "funnelSessionExpired": "Sesja Funnel wygasła",
     "name": "Nazwa",
     "newCase": "Nowy przypadek",
     "quitUploadWarning": "Porzucić projekty?",

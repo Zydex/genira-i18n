@@ -5,9 +5,11 @@
     "browse": "Procurar",
     "browseDirectories": "Procurar pastas",
     "browseFiles": "Procurar ficheiros",
+    "connectFunnel": "Ligar Funnel",
     "downloadDesigns": "Transferir designs",
     "moveToNewCase": "Mover para novo caso",
     "newCase": "Novo caso",
+    "sendAgain": "Enviar novamente",
     "sendToFunnel": "Enviar para Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Falha ao processar {{count}} caso",
     "failedToProcessCases_other": "Falha ao processar {{count}} casos",
+    "funnelNotConnected": "O Genira já não está ligado ao Funnel. Volte a ligar o Funnel em Gerir > Aplicações para enviar casos.",
     "missingUpperAndLower": {
       "message": "Os nomes das digitalizações não seguem uma convenção reconhecida. Atualize os nomes dos ficheiros ou crie uma nova convenção de nomenclatura. <a>Saber mais</a>",
       "title": "Não foi possível reconhecer as digitalizações"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Parece que um ou mais dos seus ficheiros já são modelos com base. Carregue digitalizações em bruto para gerar modelos com base.\n\n<a>Informe-nos</a> se esperava poder utilizar modelos com base ou se tiver outro feedback a dar.",
+    "casesAlreadyInFunnel_one": "Este caso já foi enviado para Funnel. Enviá-lo novamente como uma nova peça?",
+    "casesAlreadyInFunnel_other": "{{count}} casos já foram enviados para Funnel. Enviá-los novamente como novas peças?",
     "downloadRejectedDesigns_one": "Serão debitados {{cost}} créditos na sua conta.",
     "downloadRejectedDesigns_other": "A sua seleção contém {{count}} casos que foram previamente rejeitados.\n\nSerão debitados {{cost}} créditos na sua conta.",
     "downloadRejectedInsufficientCredits_one": "Não é possível transferir designs rejeitados devido a créditos insuficientes.\n\nContacte o Administrador ou o Proprietário da organização para carregar créditos.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>e mais {{count}}</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>e mais {{count}}</span>",
     "emptyFolderHelp": "Não foram detetados ficheiros na pasta selecionada. Verifique o conteúdo e tente novamente.",
+    "funnelAccessDenied": "O acesso à sua conta Funnel não foi concedido. Para enviar casos para o Funnel, ligue-o em Gerir > Aplicações e aprove o acesso.",
+    "funnelConnectionFailed": "O Genira não conseguiu ligar-se à sua conta Funnel. Inicie sessão no Funnel para a voltar a ligar.",
+    "funnelDisconnected": "O Genira foi desligado no Funnel. Para voltar a enviar casos para o Funnel, ligue-o em Gerir > Aplicações.",
+    "funnelSessionExpired": "A sua sessão do Funnel expirou. Inicie sessão no Funnel para continuar a enviar casos.",
     "markCasesAsRejected": "Os designs rejeitados não podem ser transferidos. Todos os créditos retidos para este design serão reembolsados.",
     "noCases": "Nenhum caso encontrado",
     "noScans": "Este caso não tem digitalizações.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} casos serão removidos permanentemente do sistema."
   },
   "title": {
+    "alreadySentToFunnel": "Já enviado para Funnel",
     "caseID": "ID do caso",
     "caseName": "Nome do caso",
     "caseNumber": "Número do caso",
@@ -222,6 +232,10 @@
     "designs": "Designs",
     "downloadRejectedDesigns": "Transferir designs rejeitados?",
     "failed": "Falhou",
+    "funnelAccessDenied": "Acesso ao Funnel não concedido",
+    "funnelConnectionFailed": "Falha na ligação ao Funnel",
+    "funnelDisconnected": "Funnel desligado",
+    "funnelSessionExpired": "Sessão do Funnel expirada",
     "name": "Nome",
     "newCase": "Novo caso",
     "quitUploadWarning": "Descartar designs?",

@@ -5,9 +5,11 @@
     "browse": "Răsfoiți",
     "browseDirectories": "Răsfoiți folderele",
     "browseFiles": "Răsfoiți fișierele",
+    "connectFunnel": "Conectați Funnel",
     "downloadDesigns": "Descărcați design-urile",
     "moveToNewCase": "Mutați într-un caz nou",
     "newCase": "Caz nou",
+    "sendAgain": "Trimiteți din nou",
     "sendToFunnel": "Trimiteți în Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Procesarea a {{count}} caz a eșuat",
     "failedToProcessCases_other": "Procesarea a {{count}} cazuri a eșuat",
+    "funnelNotConnected": "Genira nu mai este conectat la Funnel. Reconectați Funnel din Gestionare > Aplicații pentru a trimite cazuri.",
     "missingUpperAndLower": {
       "message": "Numele scanărilor nu respectă o convenție recunoscută. Actualizați numele fișierelor sau creați o nouă convenție de denumire. <a>Aflați mai multe</a>",
       "title": "Scanările nu pot fi recunoscute"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Se pare că unul sau mai multe dintre fișierele dvs. sunt deja modele cu soclu. Încărcați scanări brute pentru a genera modele cu soclu.\n\n<a>Anunțați-ne</a> dacă vă așteptați să puteți utiliza modele cu soclu sau dacă aveți alt feedback.",
+    "casesAlreadyInFunnel_one": "Acest caz a fost deja trimis în Funnel. Îl trimiteți din nou ca piesă nouă?",
+    "casesAlreadyInFunnel_other": "{{count}} cazuri au fost deja trimise în Funnel. Le trimiteți din nou ca piese noi?",
     "downloadRejectedDesigns_one": "Din contul dvs. se vor debita {{cost}} credite.",
     "downloadRejectedDesigns_other": "Selecția dvs. conține {{count}} cazuri care au fost respinse anterior.\n\nDin contul dvs. se vor debita {{cost}} credite.",
     "downloadRejectedInsufficientCredits_one": "Design-urile respinse nu pot fi descărcate din cauza creditelor insuficiente.\n\nContactați administratorul sau proprietarul organizației pentru a reîncărca creditele.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>și încă {{count}}</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>și încă {{count}}</span>",
     "emptyFolderHelp": "Nu au fost detectate fișiere în folderul selectat. Verificați conținutul și încercați din nou.",
+    "funnelAccessDenied": "Accesul la contul dvs. Funnel nu a fost acordat. Pentru a trimite cazuri către Funnel, conectați-l din Gestionare > Aplicații și aprobați accesul.",
+    "funnelConnectionFailed": "Genira nu s-a putut conecta la contul dvs. Funnel. Autentificați-vă în Funnel pentru a-l conecta din nou.",
+    "funnelDisconnected": "Genira a fost deconectat în Funnel. Pentru a trimite din nou cazuri către Funnel, conectați-l din Gestionare > Aplicații.",
+    "funnelSessionExpired": "Sesiunea dvs. Funnel a expirat. Conectați-vă la Funnel pentru a continua să trimiteți cazuri.",
     "markCasesAsRejected": "Design-urile respinse nu pot fi descărcate. Toate creditele rezervate pentru acest design vor fi rambursate.",
     "noCases": "Nu au fost găsite cazuri",
     "noScans": "Acest caz nu are scanări.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} cazuri vor fi eliminate definitiv din sistem."
   },
   "title": {
+    "alreadySentToFunnel": "Deja trimis în Funnel",
     "caseID": "ID caz",
     "caseName": "Nume caz",
     "caseNumber": "Număr caz",
@@ -222,6 +232,10 @@
     "designs": "Design-uri",
     "downloadRejectedDesigns": "Descărcați design-urile respinse?",
     "failed": "Eșuat",
+    "funnelAccessDenied": "Accesul la Funnel nu a fost acordat",
+    "funnelConnectionFailed": "Conectarea la Funnel a eșuat",
+    "funnelDisconnected": "Funnel deconectat",
+    "funnelSessionExpired": "Sesiunea Funnel a expirat",
     "name": "Nume",
     "newCase": "Caz nou",
     "quitUploadWarning": "Renunțați la design-uri?",

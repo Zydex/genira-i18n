@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Apps",
+    "connect": "Verbinden",
+    "connected": "Verbonden",
+    "unlink": "Ontkoppelen"
+  },
+  "message": {
+    "funnelDescription": "Stuur cases rechtstreeks naar Funnel om ze op uw Asiga-printers af te drukken.",
+    "noApps": "Geen apps gekoppeld",
+    "noAppsInfo": "Gekoppelde apps worden hier weergegeven. Gebruik de knop 'Apps' hieronder om beschikbare apps te bekijken die gekoppeld kunnen worden.",
+    "unlinkCases": "Uw organisatie kan dan geen cases meer naar {{name}} sturen. Al verzonden cases blijven in {{name}}.",
+    "unlinkInApp": "Genira wordt ontkoppeld in {{name}}. U wordt naar de pagina Verbonden apps van {{name}} gebracht om de koppeling te verwijderen."
+  },
+  "title": {
+    "apps": "Apps",
+    "connectedApps": "Verbonden apps",
+    "name": "Naam",
+    "unlink_name": "{{name}} ontkoppelen?"
+  },
+  "tooltips": {
+    "apps": "Toont de apps waarmee Genira verbinding kan maken. Gebruik deze om cases naar andere diensten te sturen.",
+    "connectedApps": "Toont de apps waarmee Genira verbonden is."
+  }
+}

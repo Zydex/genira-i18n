@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Appar",
+    "connect": "Anslut",
+    "connected": "Ansluten",
+    "unlink": "Avlänka"
+  },
+  "message": {
+    "funnelDescription": "Skicka fall direkt till Funnel för att skriva ut dem på dina Asiga-skrivare.",
+    "noApps": "Inga appar länkade",
+    "noAppsInfo": "Länkade appar kommer att listas här. Använd knappen \"Appar\" nedan för att se tillgängliga appar som kan länkas.",
+    "unlinkCases": "Din organisation kommer inte längre att kunna skicka fall till {{name}}. Fall som redan skickats finns kvar i {{name}}.",
+    "unlinkInApp": "Genira avlänkas i {{name}}. Du kommer till sidan Anslutna appar i {{name}} för att avlänka den."
+  },
+  "title": {
+    "apps": "Appar",
+    "connectedApps": "Anslutna appar",
+    "name": "Namn",
+    "unlink_name": "Avlänka {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Visar de appar som Genira kan ansluta till. Använd dem för att skicka fall till andra tjänster.",
+    "connectedApps": "Visar de appar som Genira är ansluten till."
+  }
+}
