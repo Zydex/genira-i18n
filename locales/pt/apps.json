@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Aplicações",
+    "connect": "Ligar",
+    "connected": "Ligado",
+    "unlink": "Desassociar"
+  },
+  "message": {
+    "funnelDescription": "Envie casos diretamente para o Funnel para os imprimir nas suas impressoras Asiga.",
+    "noApps": "Sem Aplicações Associadas",
+    "noAppsInfo": "As aplicações associadas serão listadas aqui. Utilize o botão 'Aplicações' abaixo para ver as aplicações disponíveis que podem ser associadas.",
+    "unlinkCases": "A sua organização deixará de poder enviar casos para o {{name}}. Os casos já enviados permanecerão no {{name}}.",
+    "unlinkInApp": "A Genira é desassociada no {{name}}. Será encaminhado para a página Aplicações Ligadas do {{name}} para a desassociar."
+  },
+  "title": {
+    "apps": "Aplicações",
+    "connectedApps": "Aplicações Ligadas",
+    "name": "Nome",
+    "unlink_name": "Desassociar {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Lista as aplicações às quais a Genira se pode ligar. Utilize-as para enviar casos para outros serviços.",
+    "connectedApps": "Lista as aplicações às quais a Genira está ligada."
+  }
+}

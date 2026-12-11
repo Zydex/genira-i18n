@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Aplikace",
+    "connect": "Připojit",
+    "connected": "Připojeno",
+    "unlink": "Zrušit propojení"
+  },
+  "message": {
+    "funnelDescription": "Odesílejte případy přímo do Funnelu a tiskněte je na svých tiskárnách Asiga.",
+    "noApps": "Žádné propojené aplikace",
+    "noAppsInfo": "Propojené aplikace budou zobrazeny zde. Pomocí tlačítka „Aplikace“ níže zobrazíte dostupné aplikace, které lze propojit.",
+    "unlinkCases": "Vaše organizace již nebude moci odesílat případy do služby {{name}}. Již odeslané případy zůstanou ve službě {{name}}.",
+    "unlinkInApp": "Genira se odpojuje ve službě {{name}}. Budete přesměrováni na stránku Připojené aplikace ve službě {{name}}, kde ji odpojíte."
+  },
+  "title": {
+    "apps": "Aplikace",
+    "connectedApps": "Připojené aplikace",
+    "name": "Název",
+    "unlink_name": "Odpojit {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Zobrazuje seznam aplikací, ke kterým se Genira může připojit. Pomocí nich můžete odesílat případy do jiných služeb.",
+    "connectedApps": "Zobrazuje seznam aplikací, ke kterým je Genira připojena."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Aplicații",
+    "connect": "Conectează",
+    "connected": "Conectat",
+    "unlink": "Elimină legătura"
+  },
+  "message": {
+    "funnelDescription": "Trimiteți cazurile direct în Funnel pentru a le imprima pe imprimantele Asiga.",
+    "noApps": "Nicio aplicație conectată",
+    "noAppsInfo": "Aplicațiile conectate vor fi afișate aici. Folosiți butonul „Aplicații” de mai jos pentru a vedea aplicațiile disponibile care pot fi conectate.",
+    "unlinkCases": "Organizația dvs. nu va mai putea trimite cazuri către {{name}}. Cazurile deja trimise vor rămâne în {{name}}.",
+    "unlinkInApp": "Legătura cu Genira se elimină în {{name}}. Veți fi direcționat către pagina Aplicații conectate din {{name}} pentru a o elimina."
+  },
+  "title": {
+    "apps": "Aplicații",
+    "connectedApps": "Aplicații conectate",
+    "name": "Nume",
+    "unlink_name": "Deconectați {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Afișează aplicațiile la care se poate conecta Genira. Folosiți-le pentru a trimite cazuri către alte servicii.",
+    "connectedApps": "Afișează aplicațiile la care este conectată Genira."
+  }
+}

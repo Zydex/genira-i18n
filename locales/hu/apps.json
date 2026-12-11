@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Alkalmazások",
+    "connect": "Csatlakozás",
+    "connected": "Csatlakoztatva",
+    "unlink": "Leválasztás"
+  },
+  "message": {
+    "funnelDescription": "Küldje az eseteket közvetlenül a Funnelbe, és nyomtassa ki őket Asiga nyomtatóin.",
+    "noApps": "Nincs csatlakoztatott alkalmazás",
+    "noAppsInfo": "A csatlakoztatott alkalmazások itt jelennek meg. Használja az alábbi „Alkalmazások” gombot a csatlakoztatható alkalmazások megtekintéséhez.",
+    "unlinkCases": "Szervezete többé nem tud eseteket küldeni a(z) {{name}} szolgáltatásba. A már elküldött esetek a(z) {{name}} szolgáltatásban maradnak.",
+    "unlinkInApp": "A Genira leválasztása a(z) {{name}} szolgáltatásban történik. A rendszer átirányítja a(z) {{name}} Csatlakoztatott alkalmazások oldalára a leválasztáshoz."
+  },
+  "title": {
+    "apps": "Alkalmazások",
+    "connectedApps": "Csatlakoztatott alkalmazások",
+    "name": "Név",
+    "unlink_name": "Leválasztja a(z) {{name}} alkalmazást?"
+  },
+  "tooltips": {
+    "apps": "Felsorolja azokat az alkalmazásokat, amelyekhez a Genira csatlakozhat. Ezek segítségével eseteket küldhet más szolgáltatásoknak.",
+    "connectedApps": "Felsorolja azokat az alkalmazásokat, amelyekhez a Genira csatlakozik."
+  }
+}

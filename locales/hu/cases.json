@@ -5,9 +5,11 @@
     "browse": "Tallózás",
     "browseDirectories": "Mappák tallózása",
     "browseFiles": "Fájlok tallózása",
+    "connectFunnel": "Funnel csatlakoztatása",
     "downloadDesigns": "Tervek letöltése",
     "moveToNewCase": "Áthelyezés új esetbe",
     "newCase": "Új eset",
+    "sendAgain": "Újraküldés",
     "sendToFunnel": "Küldés a Funnelbe"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "{{count}} eset feldolgozása sikertelen",
     "failedToProcessCases_other": "{{count}} eset feldolgozása sikertelen",
+    "funnelNotConnected": "A Genira már nem csatlakozik a Funnelhez. Az esetek küldéséhez csatlakoztassa újra a Funnelt a Kezelés > Alkalmazások menüben.",
     "missingUpperAndLower": {
       "message": "A szkennelések nevei nem követnek ismert elnevezési konvenciót. Módosítsa a fájlneveket, vagy hozzon létre új elnevezési konvenciót. <a>További információ</a>",
       "title": "A szkennelések nem ismerhetők fel"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Úgy tűnik, hogy egy vagy több fájlja már talpazott modell. Talpazott modellek létrehozásához töltsön fel nyers szkenneléseket.\n\n<a>Jelezze nekünk</a>, ha arra számított, hogy talpazott modelleket is használhat, vagy ha egyéb visszajelzése van.",
+    "casesAlreadyInFunnel_one": "Ezt az esetet már elküldték a Funnelbe. Elküldi újra új alkatrészként?",
+    "casesAlreadyInFunnel_other": "{{count}} esetet már elküldtek a Funnelbe. Elküldi őket újra új alkatrészekként?",
     "downloadRejectedDesigns_one": "A fiókjából {{cost}} kredit kerül levonásra.",
     "downloadRejectedDesigns_other": "A kijelölés {{count}} korábban elutasított esetet tartalmaz.\n\nA fiókjából {{cost}} kredit kerül levonásra.",
     "downloadRejectedInsufficientCredits_one": "Az elutasított tervek nem tölthetők le, mert nincs elegendő kredit.\n\nA kreditek feltöltéséhez forduljon a szervezet adminisztrátorához vagy tulajdonosához.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>és még {{count}}</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>és még {{count}}</span>",
     "emptyFolderHelp": "A kiválasztott mappában nem található fájl. Ellenőrizze a tartalmát, és próbálja újra.",
+    "funnelAccessDenied": "A Funnel-fiókjához való hozzáférés nem lett megadva. Ha eseteket szeretne küldeni a Funnelbe, csatlakoztassa a Kezelés > Alkalmazások menüben, és engedélyezze a hozzáférést.",
+    "funnelConnectionFailed": "A Genira nem tudott csatlakozni a Funnel-fiókjához. Jelentkezzen be a Funnelbe az újracsatlakozáshoz.",
+    "funnelDisconnected": "A Genira kapcsolatát megszüntették a Funnelben. Ha ismét eseteket szeretne küldeni a Funnelbe, csatlakoztassa a Kezelés > Alkalmazások menüben.",
+    "funnelSessionExpired": "A Funnel-munkamenete lejárt. Jelentkezzen be a Funnelbe az esetek további küldéséhez.",
     "markCasesAsRejected": "Az elutasított tervek nem tölthetők le. Az ehhez a tervhez zárolt kreditek visszatérítésre kerülnek.",
     "noCases": "Nem található eset",
     "noScans": "Ehhez az esethez nem tartoznak szkennelések.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} eset véglegesen törlődik a rendszerből."
   },
   "title": {
+    "alreadySentToFunnel": "Már elküldve a Funnelbe",
     "caseID": "Esetazonosító",
     "caseName": "Eset neve",
     "caseNumber": "Esetszám",
@@ -222,6 +232,10 @@
     "designs": "Tervek",
     "downloadRejectedDesigns": "Letölti az elutasított terveket?",
     "failed": "Sikertelen",
+    "funnelAccessDenied": "A Funnel-hozzáférés nincs megadva",
+    "funnelConnectionFailed": "A Funnel-kapcsolat sikertelen",
+    "funnelDisconnected": "A Funnel kapcsolata megszakadt",
+    "funnelSessionExpired": "A Funnel-munkamenet lejárt",
     "name": "Név",
     "newCase": "Új eset",
     "quitUploadWarning": "Elveti a terveket?",

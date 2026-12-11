@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Apps",
+    "connect": "Connect",
+    "connected": "Connected",
+    "unlink": "Unlink"
+  },
+  "message": {
+    "funnelDescription": "Send cases straight to Funnel to print them on your Asiga printers.",
+    "noApps": "No Apps Linked",
+    "noAppsInfo": "Linked apps will be listed here. Use the 'Apps' button below to view available apps that can be linked.",
+    "unlinkCases": "Your organisation will no longer be able to send cases to {{name}}. Cases already sent will remain in {{name}}.",
+    "unlinkInApp": "Genira can only be unlinked in {{name}}. You will be taken to the {{name}} Connected Apps page to unlink it."
+  },
+  "title": {
+    "apps": "Apps",
+    "connectedApps": "Connected Apps",
+    "name": "Name",
+    "unlink_name": "Unlink {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Lists the apps Genira can connect to. Use these to send cases to other services.",
+    "connectedApps": "Lists the apps Genira is connected to."
+  }
+}

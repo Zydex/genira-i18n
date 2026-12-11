@@ -5,9 +5,11 @@
     "browse": "Procházet",
     "browseDirectories": "Procházet složky",
     "browseFiles": "Procházet soubory",
+    "connectFunnel": "Připojit Funnel",
     "downloadDesigns": "Stáhnout návrhy",
     "moveToNewCase": "Přesunout do nového případu",
     "newCase": "Nový případ",
+    "sendAgain": "Odeslat znovu",
     "sendToFunnel": "Odeslat do Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Nepodařilo se zpracovat {{count}} případ",
     "failedToProcessCases_other": "Nepodařilo se zpracovat případy (počet: {{count}})",
+    "funnelNotConnected": "Genira již není připojena k Funnel. Pro odesílání případů znovu připojte Funnel v sekci Spravovat > Aplikace.",
     "missingUpperAndLower": {
       "message": "Názvy skenů neodpovídají žádné rozpoznané konvenci. Upravte názvy souborů nebo vytvořte novou konvenci pojmenování. <a>Další informace</a>",
       "title": "Skeny nelze rozpoznat"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Zdá se, že jeden nebo více vašich souborů již jsou modely se soklem. Nahrajte surové skeny pro vygenerování modelů se soklem.\n\n<a>Dejte nám vědět</a>, pokud jste očekávali, že budete moci použít modely se soklem, nebo máte jinou zpětnou vazbu.",
+    "casesAlreadyInFunnel_one": "Tento případ již byl odeslán do Funnel. Odeslat jej znovu jako nový díl?",
+    "casesAlreadyInFunnel_other": "Případy (počet: {{count}}) již byly odeslány do Funnel. Odeslat je znovu jako nové díly?",
     "downloadRejectedDesigns_one": "Z vašeho účtu bude odečteno {{cost}} kreditů.",
     "downloadRejectedDesigns_other": "Váš výběr obsahuje případy, které byly dříve zamítnuty (počet: {{count}}).\n\nZ vašeho účtu bude odečteno {{cost}} kreditů.",
     "downloadRejectedInsufficientCredits_one": "Zamítnuté návrhy nelze stáhnout z důvodu nedostatku kreditů.\n\nO dobití kreditů požádejte administrátora nebo vlastníka organizace.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>a {{count}} další</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>a další ({{count}})</span>",
     "emptyFolderHelp": "Ve vybrané složce nebyly zjištěny žádné soubory. Zkontrolujte její obsah a zkuste to znovu.",
+    "funnelAccessDenied": "Přístup k vašemu účtu Funnel nebyl udělen. Chcete-li odesílat případy do Funnel, připojte jej v sekci Spravovat > Aplikace a povolte přístup.",
+    "funnelConnectionFailed": "Genira se nemohla připojit k vašemu účtu Funnel. Přihlaste se do Funnel a připojte jej znovu.",
+    "funnelDisconnected": "Genira byla ve Funnel odpojena. Chcete-li znovu odesílat případy do Funnel, připojte jej v sekci Spravovat > Aplikace.",
+    "funnelSessionExpired": "Vaše relace Funnel vypršela. Přihlaste se do Funnel, abyste mohli dál odesílat případy.",
     "markCasesAsRejected": "Zamítnuté návrhy nelze stáhnout. Veškeré kredity blokované pro tento návrh budou vráceny.",
     "noCases": "Nebyly nalezeny žádné případy",
     "noScans": "Tento případ nemá žádné skeny.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "Případy (počet: {{count}}) budou trvale odstraněny ze systému."
   },
   "title": {
+    "alreadySentToFunnel": "Již odesláno do Funnel",
     "caseID": "ID případu",
     "caseName": "Název případu",
     "caseNumber": "Číslo případu",
@@ -222,6 +232,10 @@
     "designs": "Návrhy",
     "downloadRejectedDesigns": "Stáhnout zamítnuté návrhy?",
     "failed": "Selhalo",
+    "funnelAccessDenied": "Přístup k Funnel nebyl udělen",
+    "funnelConnectionFailed": "Připojení k Funnel selhalo",
+    "funnelDisconnected": "Funnel odpojen",
+    "funnelSessionExpired": "Relace Funnel vypršela",
     "name": "Název",
     "newCase": "Nový případ",
     "quitUploadWarning": "Zahodit návrhy?",

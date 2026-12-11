@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Apps",
+    "connect": "Verbinden",
+    "connected": "Verbunden",
+    "unlink": "Verknüpfung aufheben"
+  },
+  "message": {
+    "funnelDescription": "Senden Sie Fälle direkt an Funnel, um sie auf Ihren Asiga-Druckern zu drucken.",
+    "noApps": "Keine Apps verknüpft",
+    "noAppsInfo": "Verknüpfte Apps werden hier aufgelistet. Verwenden Sie die Schaltfläche „Apps“ unten, um verfügbare Apps anzuzeigen, die verknüpft werden können.",
+    "unlinkCases": "Ihre Organisation kann dann keine Fälle mehr an {{name}} senden. Bereits gesendete Fälle verbleiben in {{name}}.",
+    "unlinkInApp": "Die Verknüpfung von Genira wird in {{name}} aufgehoben. Sie werden zur Seite „Verbundene Apps“ von {{name}} weitergeleitet, um die Verknüpfung aufzuheben."
+  },
+  "title": {
+    "apps": "Apps",
+    "connectedApps": "Verbundene Apps",
+    "name": "Name",
+    "unlink_name": "{{name}}-Verknüpfung aufheben?"
+  },
+  "tooltips": {
+    "apps": "Listet die Apps auf, mit denen sich Genira verbinden kann. Verwenden Sie diese, um Fälle an andere Dienste zu senden.",
+    "connectedApps": "Listet die Apps auf, mit denen Genira verbunden ist."
+  }
+}

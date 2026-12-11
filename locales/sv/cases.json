@@ -5,9 +5,11 @@
     "browse": "Bläddra",
     "browseDirectories": "Bläddra bland mappar",
     "browseFiles": "Bläddra bland filer",
+    "connectFunnel": "Anslut Funnel",
     "downloadDesigns": "Ladda ned designer",
     "moveToNewCase": "Flytta till nytt fall",
     "newCase": "Nytt fall",
+    "sendAgain": "Skicka igen",
     "sendToFunnel": "Skicka till Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Det gick inte att bearbeta {{count}} fall",
     "failedToProcessCases_other": "Det gick inte att bearbeta {{count}} fall",
+    "funnelNotConnected": "Genira är inte längre anslutet till Funnel. Anslut Funnel igen under Hantera > Appar för att skicka fall.",
     "missingUpperAndLower": {
       "message": "Skanningarnas namn följer inte en känd namnkonvention. Uppdatera filnamnen eller skapa en ny namnkonvention. <a>Läs mer</a>",
       "title": "Det går inte att känna igen skanningarna"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Det verkar som att en eller flera av dina filer redan är modeller med sockel. Ladda upp råskanningar för att generera modeller med sockel.\n\n<a>Hör av dig</a> om du förväntade dig att kunna använda modeller med sockel, eller om du har annan feedback.",
+    "casesAlreadyInFunnel_one": "Det här fallet har redan skickats till Funnel. Skicka det igen som en ny del?",
+    "casesAlreadyInFunnel_other": "{{count}} fall har redan skickats till Funnel. Skicka dem igen som nya delar?",
     "downloadRejectedDesigns_one": "Ditt konto kommer att debiteras {{cost}} krediter.",
     "downloadRejectedDesigns_other": "Ditt urval innehåller {{count}} fall som tidigare har avvisats.\n\nDitt konto kommer att debiteras {{cost}} krediter.",
     "downloadRejectedInsufficientCredits_one": "Det går inte att ladda ned avvisade designer på grund av otillräckliga krediter.\n\nKontakta organisationens administratör eller ägare för att fylla på krediter.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>och {{count}} till</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>och {{count}} till</span>",
     "emptyFolderHelp": "Inga filer upptäcktes i den valda mappen. Kontrollera innehållet och försök igen.",
+    "funnelAccessDenied": "Åtkomst till ditt Funnel-konto beviljades inte. Anslut det under Hantera > Appar och godkänn åtkomsten för att skicka fall till Funnel.",
+    "funnelConnectionFailed": "Genira kunde inte ansluta till ditt Funnel-konto. Logga in på Funnel för att ansluta det igen.",
+    "funnelDisconnected": "Genira kopplades från i Funnel. Anslut det under Hantera > Appar för att skicka fall till Funnel igen.",
+    "funnelSessionExpired": "Din Funnel-session har gått ut. Logga in på Funnel för att fortsätta skicka fall.",
     "markCasesAsRejected": "Avvisade designer kan inte laddas ned. Eventuella krediter som reserverats för denna design återbetalas.",
     "noCases": "Inga fall hittades",
     "noScans": "Det här fallet har inga skanningar.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} fall kommer att tas bort permanent från systemet."
   },
   "title": {
+    "alreadySentToFunnel": "Redan skickat till Funnel",
     "caseID": "Fall-ID",
     "caseName": "Fallnamn",
     "caseNumber": "Fallnummer",
@@ -222,6 +232,10 @@
     "designs": "Designer",
     "downloadRejectedDesigns": "Ladda ned avvisade designer?",
     "failed": "Misslyckades",
+    "funnelAccessDenied": "Åtkomst till Funnel beviljades inte",
+    "funnelConnectionFailed": "Anslutningen till Funnel misslyckades",
+    "funnelDisconnected": "Funnel frånkopplat",
+    "funnelSessionExpired": "Funnel-sessionen har gått ut",
     "name": "Namn",
     "newCase": "Nytt fall",
     "quitUploadWarning": "Kassera designer?",

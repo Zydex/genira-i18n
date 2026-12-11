@@ -5,9 +5,11 @@
     "browse": "Parcourir",
     "browseDirectories": "Parcourir les dossiers",
     "browseFiles": "Parcourir les fichiers",
+    "connectFunnel": "Connecter Funnel",
     "downloadDesigns": "Télécharger les conceptions",
     "moveToNewCase": "Déplacer vers un nouveau cas",
     "newCase": "Nouveau cas",
+    "sendAgain": "Renvoyer",
     "sendToFunnel": "Envoyer vers Funnel"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Échec du traitement de {{count}} cas",
     "failedToProcessCases_other": "Échec du traitement de {{count}} cas",
+    "funnelNotConnected": "Genira n'est plus connecté à Funnel. Reconnectez Funnel depuis Gérer > Applications pour envoyer des cas.",
     "missingUpperAndLower": {
       "message": "Les noms des scans ne respectent pas une convention reconnue. Modifiez les noms des fichiers ou créez une nouvelle convention de nommage. <a>En savoir plus</a>",
       "title": "Impossible de reconnaître les scans"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Il semble qu'un ou plusieurs de vos fichiers soient déjà des modèles avec socle. Importez des scans bruts pour générer des modèles avec socle.\n\n<a>Faites-nous savoir</a> si vous pensiez pouvoir utiliser des modèles avec socle, ou si vous avez d'autres commentaires à nous transmettre.",
+    "casesAlreadyInFunnel_one": "Ce cas a déjà été envoyé vers Funnel. Le renvoyer en tant que nouvelle pièce ?",
+    "casesAlreadyInFunnel_other": "{{count}} cas ont déjà été envoyés vers Funnel. Les renvoyer en tant que nouvelles pièces ?",
     "downloadRejectedDesigns_one": "Votre compte sera débité de {{cost}} crédits.",
     "downloadRejectedDesigns_other": "Votre sélection contient {{count}} cas qui ont déjà été rejetés.\n\nVotre compte sera débité de {{cost}} crédits.",
     "downloadRejectedInsufficientCredits_one": "Impossible de télécharger les conceptions rejetées en raison de crédits insuffisants.\n\nContactez l'administrateur ou le propriétaire de l'organisation pour recharger les crédits.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>et {{count}} autre</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>et {{count}} autres</span>",
     "emptyFolderHelp": "Aucun fichier n'a été détecté dans le dossier sélectionné. Vérifiez son contenu et réessayez.",
+    "funnelAccessDenied": "L'accès à votre compte Funnel n'a pas été accordé. Pour envoyer des cas à Funnel, connectez-le depuis Gérer > Applications et autorisez l'accès.",
+    "funnelConnectionFailed": "Genira n'a pas pu se connecter à votre compte Funnel. Connectez-vous à Funnel pour le reconnecter.",
+    "funnelDisconnected": "Genira a été déconnecté dans Funnel. Pour envoyer à nouveau des cas à Funnel, connectez-le depuis Gérer > Applications.",
+    "funnelSessionExpired": "Votre session Funnel a expiré. Connectez-vous à Funnel pour continuer à envoyer des cas.",
     "markCasesAsRejected": "Les conceptions rejetées ne peuvent pas être téléchargées. Les crédits réservés pour cette conception seront remboursés.",
     "noCases": "Aucun cas trouvé",
     "noScans": "Ce cas ne contient aucun scan.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} cas seront définitivement supprimés du système."
   },
   "title": {
+    "alreadySentToFunnel": "Déjà envoyé vers Funnel",
     "caseID": "ID du cas",
     "caseName": "Nom du cas",
     "caseNumber": "Numéro du cas",
@@ -222,6 +232,10 @@
     "designs": "Conceptions",
     "downloadRejectedDesigns": "Télécharger les conceptions rejetées ?",
     "failed": "Échec",
+    "funnelAccessDenied": "Accès à Funnel non accordé",
+    "funnelConnectionFailed": "Échec de la connexion à Funnel",
+    "funnelDisconnected": "Funnel déconnecté",
+    "funnelSessionExpired": "Session Funnel expirée",
     "name": "Nom",
     "newCase": "Nouveau cas",
     "quitUploadWarning": "Abandonner les conceptions ?",

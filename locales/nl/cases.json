@@ -5,9 +5,11 @@
     "browse": "Bladeren",
     "browseDirectories": "Mappen doorbladeren",
     "browseFiles": "Bestanden doorbladeren",
+    "connectFunnel": "Funnel verbinden",
     "downloadDesigns": "Ontwerpen downloaden",
     "moveToNewCase": "Verplaatsen naar nieuwe casus",
     "newCase": "Nieuwe casus",
+    "sendAgain": "Opnieuw verzenden",
     "sendToFunnel": "Naar Funnel verzenden"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "Verwerken van {{count}} casus mislukt",
     "failedToProcessCases_other": "Verwerken van {{count}} casussen mislukt",
+    "funnelNotConnected": "Genira is niet meer verbonden met Funnel. Verbind Funnel opnieuw via Beheren > Apps om cases te verzenden.",
     "missingUpperAndLower": {
       "message": "Scannamen volgen geen herkende naamgevingsconventie. Wijzig de bestandsnamen of maak een nieuwe naamgevingsconventie aan. <a>Meer informatie</a>",
       "title": "Scans niet herkend"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Het lijkt erop dat een of meer van uw bestanden al gesokkelde modellen zijn. Upload onbewerkte scans om gesokkelde modellen te genereren.\n\n<a>Laat het ons weten</a> als u verwachtte gesokkelde modellen te kunnen gebruiken, of als u andere feedback heeft.",
+    "casesAlreadyInFunnel_one": "Deze casus is al naar Funnel verzonden. Opnieuw verzenden als nieuw onderdeel?",
+    "casesAlreadyInFunnel_other": "{{count}} casussen zijn al naar Funnel verzonden. Opnieuw verzenden als nieuwe onderdelen?",
     "downloadRejectedDesigns_one": "Er worden {{cost}} credits van uw account afgeschreven.",
     "downloadRejectedDesigns_other": "Uw selectie bevat {{count}} casussen die eerder zijn afgewezen.\n\nEr worden {{cost}} credits van uw account afgeschreven.",
     "downloadRejectedInsufficientCredits_one": "Kan afgewezen ontwerpen niet downloaden vanwege onvoldoende credits.\n\nNeem contact op met de beheerder of eigenaar van de organisatie om credits aan te vullen.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>en nog {{count}}</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>en nog {{count}}</span>",
     "emptyFolderHelp": "Er zijn geen bestanden gevonden in de geselecteerde map. Controleer de inhoud en probeer het opnieuw.",
+    "funnelAccessDenied": "Er is geen toegang tot uw Funnel-account verleend. Verbind het via Beheren > Apps en geef toegang om cases naar Funnel te verzenden.",
+    "funnelConnectionFailed": "Genira kon geen verbinding maken met uw Funnel-account. Meld u aan bij Funnel om opnieuw verbinding te maken.",
+    "funnelDisconnected": "Genira is in Funnel losgekoppeld. Verbind het via Beheren > Apps om weer cases naar Funnel te verzenden.",
+    "funnelSessionExpired": "Uw Funnel-sessie is verlopen. Meld u aan bij Funnel om cases te blijven verzenden.",
     "markCasesAsRejected": "Afgewezen ontwerpen kunnen niet worden gedownload. Eventuele credits die voor dit ontwerp zijn gereserveerd, worden teruggestort.",
     "noCases": "Geen casussen gevonden",
     "noScans": "Deze casus heeft geen scans.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} casussen worden permanent uit het systeem verwijderd."
   },
   "title": {
+    "alreadySentToFunnel": "Al naar Funnel verzonden",
     "caseID": "Casus-ID",
     "caseName": "Casusnaam",
     "caseNumber": "Casusnummer",
@@ -222,6 +232,10 @@
     "designs": "Ontwerpen",
     "downloadRejectedDesigns": "Afgewezen ontwerpen downloaden?",
     "failed": "Mislukt",
+    "funnelAccessDenied": "Geen toegang tot Funnel verleend",
+    "funnelConnectionFailed": "Verbinding met Funnel mislukt",
+    "funnelDisconnected": "Funnel losgekoppeld",
+    "funnelSessionExpired": "Funnel-sessie verlopen",
     "name": "Naam",
     "newCase": "Nieuwe casus",
     "quitUploadWarning": "Ontwerpen verwerpen?",

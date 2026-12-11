@@ -5,9 +5,11 @@
     "browse": "Durchsuchen",
     "browseDirectories": "Ordner durchsuchen",
     "browseFiles": "Dateien durchsuchen",
+    "connectFunnel": "Funnel verbinden",
     "downloadDesigns": "Designs herunterladen",
     "moveToNewCase": "In neuen Fall verschieben",
     "newCase": "Neuer Fall",
+    "sendAgain": "Erneut senden",
     "sendToFunnel": "An Funnel senden"
   },
   "caseInspector": {
@@ -35,6 +37,7 @@
     },
     "failedToProcessCases_one": "{{count}} Fall konnte nicht verarbeitet werden",
     "failedToProcessCases_other": "{{count}} Fälle konnten nicht verarbeitet werden",
+    "funnelNotConnected": "Genira ist nicht mehr mit Funnel verbunden. Verbinden Sie Funnel unter Verwalten > Apps erneut, um Fälle zu senden.",
     "missingUpperAndLower": {
       "message": "Die Scan-Namen folgen keiner bekannten Namenskonvention. Ändern Sie die Dateinamen oder erstellen Sie eine neue Namenskonvention. <a>Mehr erfahren</a>",
       "title": "Scans können nicht erkannt werden"
@@ -140,6 +143,8 @@
   },
   "message": {
     "basedModelsUploaded": "Anscheinend sind eine oder mehrere Ihrer Dateien bereits gesockelte Modelle. Laden Sie Rohscans hoch, um gesockelte Modelle zu erzeugen.\n\n<a>Teilen Sie uns mit</a>, ob Sie erwartet haben, gesockelte Modelle verwenden zu können, oder ob Sie weiteres Feedback haben.",
+    "casesAlreadyInFunnel_one": "Dieser Fall wurde bereits an Funnel gesendet. Erneut als neues Teil senden?",
+    "casesAlreadyInFunnel_other": "{{count}} Fälle wurden bereits an Funnel gesendet. Erneut als neue Teile senden?",
     "downloadRejectedDesigns_one": "Ihrem Konto werden {{cost}} Credits belastet.",
     "downloadRejectedDesigns_other": "Ihre Auswahl enthält {{count}} Fälle, die bereits abgelehnt wurden.\n\nIhrem Konto werden {{cost}} Credits belastet.",
     "downloadRejectedInsufficientCredits_one": "Abgelehnte Designs können aufgrund unzureichender Credits nicht heruntergeladen werden.\n\nWenden Sie sich an den Administrator oder Inhaber der Organisation, um Credits aufzuladen.",
@@ -150,6 +155,10 @@
     "draggedCase_one": "<shrink>{{name}}</shrink> <span>und {{count}} weiterer</span>",
     "draggedCase_other": "<shrink>{{name}}</shrink> <span>und {{count}} weitere</span>",
     "emptyFolderHelp": "Im ausgewählten Ordner wurden keine Dateien erkannt. Überprüfen Sie den Inhalt und versuchen Sie es erneut.",
+    "funnelAccessDenied": "Der Zugriff auf Ihr Funnel-Konto wurde nicht gewährt. Um Fälle an Funnel zu senden, verbinden Sie es unter Verwalten > Apps und erlauben Sie den Zugriff.",
+    "funnelConnectionFailed": "Genira konnte keine Verbindung zu Ihrem Funnel-Konto herstellen. Melden Sie sich bei Funnel an, um die Verbindung erneut herzustellen.",
+    "funnelDisconnected": "Genira wurde in Funnel getrennt. Um wieder Fälle an Funnel zu senden, verbinden Sie es unter Verwalten > Apps.",
+    "funnelSessionExpired": "Ihre Funnel-Sitzung ist abgelaufen. Melden Sie sich bei Funnel an, um weiterhin Fälle zu senden.",
     "markCasesAsRejected": "Abgelehnte Designs können nicht heruntergeladen werden. Für dieses Design reservierte Credits werden erstattet.",
     "noCases": "Keine Fälle gefunden",
     "noScans": "Dieser Fall enthält keine Scans.",
@@ -214,6 +223,7 @@
     "permanentlyRemoveCase_other": "{{count}} Fälle werden dauerhaft aus dem System entfernt."
   },
   "title": {
+    "alreadySentToFunnel": "Bereits an Funnel gesendet",
     "caseID": "Fall-ID",
     "caseName": "Fallname",
     "caseNumber": "Fallnummer",
@@ -222,6 +232,10 @@
     "designs": "Designs",
     "downloadRejectedDesigns": "Abgelehnte Designs herunterladen?",
     "failed": "Fehlgeschlagen",
+    "funnelAccessDenied": "Zugriff auf Funnel nicht gewährt",
+    "funnelConnectionFailed": "Verbindung zu Funnel fehlgeschlagen",
+    "funnelDisconnected": "Funnel getrennt",
+    "funnelSessionExpired": "Funnel-Sitzung abgelaufen",
     "name": "Name",
     "newCase": "Neuer Fall",
     "quitUploadWarning": "Designs verwerfen?",

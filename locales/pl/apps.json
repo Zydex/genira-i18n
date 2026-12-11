@@ -1,0 +1,25 @@
+{
+  "button": {
+    "apps": "Aplikacje",
+    "connect": "Połącz",
+    "connected": "Połączono",
+    "unlink": "Odłącz"
+  },
+  "message": {
+    "funnelDescription": "Wysyłaj przypadki bezpośrednio do Funnel, aby drukować je na drukarkach Asiga.",
+    "noApps": "Brak połączonych aplikacji",
+    "noAppsInfo": "Połączone aplikacje będą wyświetlane tutaj. Użyj przycisku „Aplikacje” poniżej, aby wyświetlić dostępne aplikacje, które można połączyć.",
+    "unlinkCases": "Twoja organizacja nie będzie już mogła wysyłać przypadków do {{name}}. Przypadki już wysłane pozostaną w {{name}}.",
+    "unlinkInApp": "Genirę odłącza się w {{name}}. Zostaniesz przeniesiony na stronę Połączone aplikacje w {{name}}, aby ją odłączyć."
+  },
+  "title": {
+    "apps": "Aplikacje",
+    "connectedApps": "Połączone aplikacje",
+    "name": "Nazwa",
+    "unlink_name": "Odłączyć {{name}}?"
+  },
+  "tooltips": {
+    "apps": "Wyświetla aplikacje, z którymi Genira może się połączyć. Używaj ich, aby wysyłać przypadki do innych usług.",
+    "connectedApps": "Wyświetla aplikacje, z którymi Genira jest połączona."
+  }
+}
